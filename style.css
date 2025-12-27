@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #222;
+    line-height: 1.7;
+}
+
+/* HOME */
+.home {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1517649763962-0c623066013b");
+    background-size: cover;
+    background-position: center;
+}
+#supportArea {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-top: 10px;
+}
+#promoInfo {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-size: 16px;
+}
+
+
+
+.overlay {
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.overlay h1 {
+    font-size: 64px;
+}
+
+.overlay p {
+    font-size: 22px;
+    margin: 15px 0 25px;
+}
+
+.btn {
+    text-decoration: none;
+    background: #0b3d91;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 40px;
+    font-size: 18px;
+}
+
+/* LAYOUT */
+.page-layout {
+    display: flex;
+    gap: 30px;
+    max-width: 1300px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.left-content {
+    flex: 3;
+}
+
+.right-content {
+    flex: 1;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 30px;
+}
+
+/* SECTIONS */
+.section {
+    background: white;
+    padding: 40px;
+    margin-bottom: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.section h2 {
+    color: #0b3d91;
+    margin-bottom: 15px;
+}
+
+.section ul li {
+    margin-bottom: 8px;
+}
+
+/* HIGHLIGHT */
+.highlight {
+    background: linear-gradient(135deg, #0b3d91, #1e90ff);
+    color: white;
+}
+
+.highlight h2 {
+    color: white;
+}
+
+/* FAN ZONE */
+.right-content h3 {
+    text-align: center;
+    color: #0b3d91;
+    margin-bottom: 15px;
+}
+
+.fan-box {
+    background: #f4f6f9;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.fan-box button {
+    width: 100%;
+    padding: 10px;
+    background: #0b3d91;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .page-layout {
+        flex-direction: column;
+    }
+
+    .right-content {
+        position: static;
+    }
+
+    .overlay h1 {
+        font-size: 42px;
+    }
+}
